@@ -51,3 +51,12 @@ There is no build, lint, or test tooling; addons run inside the WoW client.
 - `time` must never be `nil` before the first `OnUpdate` tick, or tooltip concatenation errors; it is initialized to `"0:00"`.
 - Tooltip refresh reads live values on `OnEnter` rather than relying on stale upvalues.
 - Keep the `.toc` `## Version` and the load message in `Bubbles.lua` in sync.
+
+## Git policy
+
+Personal-use fork — no upstream pull requests. Never run `git commit`, `git push`,
+`git pull`, `git merge`, or `git rebase`; only read-only commands (`git diff`,
+`git status`, `git log`, `git show`). Upstream sync is handled by the CI
+`rothiss-sync.yml` (rebase + Discord alert on conflict); leave committing/pushing
+to the maintainer.
+
